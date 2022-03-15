@@ -1,1 +1,2 @@
-Hier werden alle Protokolle gesammelt.
+# Sprint 1
+## Sprint Planning
