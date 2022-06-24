@@ -21,3 +21,9 @@ The Plot Manager Script manages the planting of the item, the different growths 
 The item is of the ItemClass which transforms the crop into an item with a sprite, so that the harvested crops can be stored as a game object in the Inventory. The Add() function from the Inventory is used for this specific task.
 The Plot Manager also manages the growth of the crops with the integer plantStage and the help of the UpdatePLant() function which is called in the Plant() function.
 The Harvest() function is called in the OnMouseDown() function, so that the crop item in the inventory is planted when the Player clicks on the plot.
+
+# Animals
+TODO
+
+# Inventory
+TODO
