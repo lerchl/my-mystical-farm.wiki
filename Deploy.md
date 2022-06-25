@@ -1,7 +1,7 @@
 ## Prerequisites
 Before deploying certain prerequisites must be met.
 The project must be open in the Unity editor and the desired platform build tools must be installed.
-This description will use the _PC, Mac & Linux Standalone_ to deploy to Windows x86_64.
+This description will use the _PC, Mac & Linux Standalone_ platform to deploy to Windows x86_64.
 Additionally the _Main_ scene located in _Assets_ > _Scenes_ should be the only scene open in the editor.
 
 ## Build Settings
@@ -13,15 +13,15 @@ This will open up the build settings dialog:
 
 It is important here that _Scenes/Main_ is the only checked scene under **Scenes in Build**.
 If it is not then uncheck every other scene and check _Scenes/Main_.
-The scene can be added to the list via the _Add Open Scenes_-Button just below the list, if the scene does not show up in the list.
+The scene can be added to the list via the **Add Open Scenes**-Button just below the list, if the scene does not show up in the list.
 
 Then the desired platform and it's settings can be configured just below the the scenes.
-As stated in [prerequisites](#prerequisites), _PC, Mac & Linux Standalone_ is chosen for the platform with the settings _Windows_ for _Target Platform_ and _x86_64_ for _Architecture_.
+As stated in [prerequisites](#prerequisites), _PC, Mac & Linux Standalone_ is chosen for the **platform** with the settings _Windows_ for **Target Platform** and _x86_64_ for **Architecture**.
 
 ## Build
-The project can be build after all build settings have been adjusted via pressing the _Build_-Button in the bottom right of the dialog.  
+The project can be build after all build settings have been adjusted via pressing the **Build**-button in the bottom right of the dialog.  
 This will open up your os's directory explorer where a folder for the built game must be selected.   
 This description will create a new folder in the projects root folder called _build_ and select it.
 
-This will then start the build process and open the folder in the directory explorer.
+This will then start the build process and again open the folder in the directory explorer.
 The game can be run via running the _Lost Acre_ executable.
