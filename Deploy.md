@@ -2,10 +2,10 @@
 Before deploying certain prerequisites must be met.
 The project must be open in the Unity editor and the desired platform build tools must be installed.
 This description will use the _PC, Mac & Linux Standalone_ platform to deploy to Windows x86_64.
-Additionally the _Main_ scene located in _Assets_ > _Scenes_ should be the only scene open in the editor.
+Additionally the _Main_ scene located in **Assets** > **Scenes** should be the only scene open in the editor.
 
 ## Build Settings
-The build settings can be opened via the <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> shortcut or via navigating to _File_ > _Build Settings..._:
+The build settings can be opened via the <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> shortcut or via navigating to **File** > **Build Settings...**:
 ![Unity_WgrW4UsVEX](https://user-images.githubusercontent.com/24767024/175770871-18e6cea5-0e5c-4a29-bfdf-4a66c2795990.png)
 
 This will open up the build settings dialog:
