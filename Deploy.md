@@ -1,11 +1,10 @@
-# Deploy
-## Prerequisites
+# Prerequisites
 Before deploying certain prerequisites must be met.
 The project must be open in the Unity editor and the desired platform build tools must be installed.
 This description will use the _PC, Mac & Linux Standalone_ to deploy to Windows x86_64.
 Additionally the _Main_ scene located in _Assets_ > _Scenes_ should be the only scene open in the editor.
 
-## Build Settings
+# Build Settings
 The build settings can be opened via the <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> shortcut or via navigating to _File_ > _Build Settings..._:
 ![Unity_WgrW4UsVEX](https://user-images.githubusercontent.com/24767024/175770871-18e6cea5-0e5c-4a29-bfdf-4a66c2795990.png)
 
@@ -19,7 +18,7 @@ The scene can be added to the list via the _Add Open Scenes_-Button just below t
 Then the desired platform and it's settings can be configured just below the the scenes.
 As stated in [prerequisites](#prerequisites), _PC, Mac & Linux Standalone_ is chosen for the platform with the settings _Windows_ for _Target Platform_ and _x86_64_ for _Architecture_.
 
-## Build
+# Build
 The project can be build after all build settings have been adjusted via pressing the _Build_-Button in the bottom right of the dialog.  
 This will open up your os's directory explorer where a folder for the built game must be selected.   
 This description will create a new folder in the projects root folder called _build_ and select it.
