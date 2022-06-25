@@ -13,7 +13,7 @@ This will open up the build settings dialog:
 
 It is important here that _Scenes/Main_ is the only checked scene under **Scenes in Build**.
 If it is not then uncheck every other scene and check _Scenes/Main_.
-The scene can be added to the list via the **Add Open Scenes**-Button just below the list, if the scene does not show up in the list.
+The scene can be added to the list via the **Add Open Scenes**-button just below the list, if the scene does not show up in the list.
 
 Then the desired platform and it's settings can be configured just below the the scenes.
 As stated in [prerequisites](#prerequisites), _PC, Mac & Linux Standalone_ is chosen for the **platform** with the settings _Windows_ for **Target Platform** and _x86_64_ for **Architecture**.
