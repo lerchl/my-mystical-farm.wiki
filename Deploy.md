@@ -17,7 +17,7 @@ If it is not then uncheck every other scene and check _Scenes/Main_.
 The scene can be added to the list via the _Add Open Scenes_-Button just below the list, if the scene does not show up in the list.
 
 Then the desired platform and it's settings can be configured just below the the scenes.
-As stated in [prerequisites](#prerequisites), _PC, Mac & Linux Standalone_ is chosen for the platform with the settings _Windows_ for _Target Platform_ and _x86_64_ for Architecture.
+As stated in [prerequisites](#prerequisites), _PC, Mac & Linux Standalone_ is chosen for the platform with the settings _Windows_ for _Target Platform_ and _x86_64_ for _Architecture_.
 
 ## Build
 The project can be build after all build settings have been adjusted via pressing the _Build_-Button in the bottom right of the dialog.  
