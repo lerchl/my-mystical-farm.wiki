@@ -55,7 +55,9 @@ A cow wants to be fed a magic mushroom to turn into a mushroom cow:
 
 #### Chicken
 A chicken will randomly drop an egg, which can be picked up the player:
+<kbd>
 ![egg](https://user-images.githubusercontent.com/24767024/175817346-c35f4aca-e15b-49d5-91d9-5eaecc776739.gif)
+</kbd>
 
 A chicken wants to be fed a chili to turn into a phoenix:
 <kbd>
