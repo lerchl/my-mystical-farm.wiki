@@ -7,14 +7,16 @@ The player is also able to sprint by holding down <kbr>SHIFT</kbr>.
 They cannot sprint forever though as the player's stamina can run out. Stamin will fill up again by not sprinting.
 
 ## Sound Menu
-The sound menu can be toggled by pressing <kbd>ESC<kbd>:
+The sound menu can be toggled by pressing <kbd>ESC</kbd>:
+<kbd>
 ![Lost_Acre_3DcKc3o8Gv](https://user-images.githubusercontent.com/24767024/175813680-65689e41-068e-491e-b4de-3359be7e5180.png)
+</kbd>
 
 The effects and music volume can be adjusted with the corresponding slider.  
 Additionally, there is also a **Play effect**-button in the bottom right to play an effect sound, as there are non in the game yet.
 
 ## Inventory
-The inventory can be toggled by pressing <kbd>E<kbd>:
+The inventory can be toggled by pressing <kbd>E</kbd>:
 ![Lost_Acre_RUMaXTruGo](https://user-images.githubusercontent.com/24767024/175813773-f15f82dd-2349-4512-a55c-a4a89a58b423.png)
 
 The inventory consists of eight slots for the player to carry items. Items can be moved between slots via drag and drop and also be thrown out of the inventory by letting go of the item outside of the inventory:
