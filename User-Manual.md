@@ -25,10 +25,7 @@ The inventory can be toggled by pressing <kbd>E</kbd>:
 
 The inventory consists of eight slots for the player to carry items. Items can be moved between slots via drag and drop and also be thrown out of the inventory by letting go of the item outside of the inventory:
 <kbd>
-![Lost_Acre_MfwsHfdKA2](https://user-images.githubusercontent.com/24767024/175813901-b1799524-2723-4209-864a-fe30949bab6e.png)
-</kbd>
-<kbd>
-![Lost_Acre_YjLK52uaZn](https://user-images.githubusercontent.com/24767024/175813918-089c623d-963d-4a18-8fbb-b98d54c760bb.png)
+![drop](https://user-images.githubusercontent.com/24767024/175817277-8e5f699b-67f5-41fa-ad9f-40ba53e8dab0.gif)
 </kbd>
 
 Running over dropped items will have the player pick them up and add them to their inventory.
