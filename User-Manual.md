@@ -2,7 +2,7 @@
 The will always be in the center of the screen.  
 Movement is done via pressing the <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd>-Keys.  
 
-The player is also able to sprint by holding down <kbr>SHIFT</kbr>.
+The player is also able to sprint by holding down <kbd>SHIFT</kbd>.
 <kbd>
 ![player](https://user-images.githubusercontent.com/24767024/175816998-f98d0a9c-3fa8-4ba6-9d4f-c27566ef0bbf.gif)
 </kbd>
@@ -19,11 +19,17 @@ Additionally, there is also a **Play effect**-button in the bottom right to play
 
 ## Inventory
 The inventory can be toggled by pressing <kbd>E</kbd>:
+<kbd>
 ![Lost_Acre_RUMaXTruGo](https://user-images.githubusercontent.com/24767024/175813773-f15f82dd-2349-4512-a55c-a4a89a58b423.png)
+</kbd>
 
 The inventory consists of eight slots for the player to carry items. Items can be moved between slots via drag and drop and also be thrown out of the inventory by letting go of the item outside of the inventory:
+<kbd>
 ![Lost_Acre_MfwsHfdKA2](https://user-images.githubusercontent.com/24767024/175813901-b1799524-2723-4209-864a-fe30949bab6e.png)
+</kbd>
+<kbd>
 ![Lost_Acre_YjLK52uaZn](https://user-images.githubusercontent.com/24767024/175813918-089c623d-963d-4a18-8fbb-b98d54c760bb.png)
+</kbd>
 
 Running over dropped items will have the player pick them up and add them to their inventory.
 
@@ -37,11 +43,15 @@ This is done via dragging the food out of the inventory and onto the animal. Thi
 
 #### Cow
 A cow wants to be fed a magic mushroom to turn into a mushroom cow:
+<kbd>
 ![cow](https://user-images.githubusercontent.com/24767024/175816248-2cd96589-89e6-476e-9d44-7cc49915e3d5.gif)
+</kbd>
 
 #### Chicken
 A chicken wants to be fed a chili to turn into a phoenix:
+<kbd>
 ![chicken](https://user-images.githubusercontent.com/24767024/175816438-ee07eb8a-aadf-441a-882e-a957f7adacc2.gif)
+</kbd>
 
 ### Non-Feedable Animals
 Non-feedable animals have their mythical counterpart but no food they can be fed yet.  
@@ -50,8 +60,12 @@ Transformation occurs by left-clicking the animal.
 #### Cat
 The cat is a special animal, it has two mythical counterparts: An angel and a demon cat.  
 Left-clicking turns a cat into a angel cat and right-clicking turns it into a demon cat.
+<kbd>
 ![cat_fairy](https://user-images.githubusercontent.com/24767024/175816636-3c8c9882-83aa-4b99-8a4e-f6ac1e450642.gif)
+</kbd>
+<kbd>
 ![cat_demon](https://user-images.githubusercontent.com/24767024/175816670-f339a915-d7ad-4323-ad37-e71a2725a142.gif)
+</kbd>
 
 ### Regular Animals
 Regular animals neither have a mythical counterpart nor a food they can be fed.  
