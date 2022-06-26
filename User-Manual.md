@@ -72,7 +72,7 @@ Transformation occurs by left-clicking the animal.
 The cat is a special animal, it has two mythical counterparts: An angel and a demon cat.  
 Left-clicking turns a cat into a angel cat and right-clicking turns it into a demon cat.
 <kbd>
-![cat_fairy](https://user-images.githubusercontent.com/24767024/175816636-3c8c9882-83aa-4b99-8a4e-f6ac1e450642.gif)
+![cat_fairy](https://user-images.githubusercontent.com/24767024/175818630-53a18372-1857-4e44-b71d-2ac47b852386.gif)
 </kbd>
 <kbd>
 ![cat_demon](https://user-images.githubusercontent.com/24767024/175816670-f339a915-d7ad-4323-ad37-e71a2725a142.gif)
