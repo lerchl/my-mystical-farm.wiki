@@ -6,6 +6,7 @@ The player is also able to sprint by holding down <kbd>SHIFT</kbd>:
 <kbd>
 ![player](https://user-images.githubusercontent.com/24767024/175816998-f98d0a9c-3fa8-4ba6-9d4f-c27566ef0bbf.gif)
 </kbd>
+
 They cannot sprint forever though as the player's stamina can run out. Stamin will fill up again by not sprinting.
 
 ## Sound Menu
