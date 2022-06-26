@@ -2,7 +2,7 @@
 The will always be in the center of the screen.  
 Movement is done via pressing the <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd>-Keys.  
 
-The player is also able to sprint by holding down <kbd>SHIFT</kbd>.
+The player is also able to sprint by holding down <kbd>SHIFT</kbd>:
 <kbd>
 ![player](https://user-images.githubusercontent.com/24767024/175816998-f98d0a9c-3fa8-4ba6-9d4f-c27566ef0bbf.gif)
 </kbd>
@@ -31,7 +31,16 @@ The inventory consists of eight slots for the player to carry items. Items can b
 Running over dropped items will have the player pick them up and add them to their inventory.
 
 ## Crops
-TODO
+As seeds are not a part of the game yet plots have their crop predetermined.  
+The left 3x3 plots are chilis whilst the right 3x3 plots are magic mushrooms:
+<kbd>
+![plots](https://user-images.githubusercontent.com/24767024/175817451-6384fb50-0101-4195-b92f-417f3197d0c5.png)
+</kbd>
+
+Planting crops is done by left-clicking on the desired plot. The designated seed will appear and grow into an adult plant by some time (sped up for technical reasons):
+<kbd>
+![chilis](https://user-images.githubusercontent.com/24767024/175817813-17d7d903-8a38-432d-af09-54168b0ed1ce.gif)
+</kbd>
 
 ## Animals
 ### Feedable Animals
@@ -45,6 +54,9 @@ A cow wants to be fed a magic mushroom to turn into a mushroom cow:
 </kbd>
 
 #### Chicken
+A chicken will randomly drop an egg, which can be picked up the player:
+![egg](https://user-images.githubusercontent.com/24767024/175817346-c35f4aca-e15b-49d5-91d9-5eaecc776739.gif)
+
 A chicken wants to be fed a chili to turn into a phoenix:
 <kbd>
 ![chicken](https://user-images.githubusercontent.com/24767024/175816438-ee07eb8a-aadf-441a-882e-a957f7adacc2.gif)
