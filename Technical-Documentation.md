@@ -23,7 +23,9 @@ The Plot Manager also manages the growth of the crops with the integer plantStag
 The Harvest() function is called in the OnMouseDown() function, so that the crop item in the inventory is planted when the Player clicks on the plot.
 
 # Animals
-TODO
+The Animals have an Animal Script which allows them to move in different directions at random times. This is accomplished through a random wait and walk time followed by the calling of the ChooseDirection() function which chooses between the four possible directions. There is also the FeedableAnimal Script which is used to transform specific animals into their evolved form with the OnMouseDown() and the OnTriggerEnter2D() function.
+## Specific Animal Scripts 
+Chickens have an own extra Script to allow them to lay eggs which can be picked up by the player. Devil cats have an extra script to allow cats to transform into either one of its variants. Lastly there is the AnimalAnimation Script which uses an animator and spriterenderer combined with the animal moving mechanics and the feedableAnimal feeding mechanics to create a moving animated animal. In our case the cow is animated.
 
 # Inventory
 TODO
