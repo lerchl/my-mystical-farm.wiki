@@ -6,10 +6,14 @@ Additionally the _Main_ scene located in **Assets** > **Scenes** should be the o
 
 ## Build Settings
 The build settings can be opened via the <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> shortcut or via navigating to **File** > **Build Settings...**:
+<kbd>
 ![Unity_WgrW4UsVEX](https://user-images.githubusercontent.com/24767024/175770871-18e6cea5-0e5c-4a29-bfdf-4a66c2795990.png)
+</kbd>
 
 This will open up the build settings dialog:
+<kbd>
 ![Unity_C7vi2YHO0U](https://user-images.githubusercontent.com/24767024/175771022-f41ffb37-9b69-4365-9d5f-6893d80b4e06.png)
+</kbd>
 
 It is important here that _Scenes/Main_ is the only checked scene under **Scenes in Build**.
 If it is not then uncheck every other scene and check _Scenes/Main_.
