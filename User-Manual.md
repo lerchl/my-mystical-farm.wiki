@@ -25,7 +25,7 @@ The inventory can be toggled by pressing <kbd>E</kbd>:
 
 The inventory consists of eight slots for the player to carry items. Items can be moved between slots via drag and drop and also be thrown out of the inventory by letting go of the item outside of the inventory:
 <kbd>
-![drop](https://user-images.githubusercontent.com/24767024/175817277-8e5f699b-67f5-41fa-ad9f-40ba53e8dab0.gif)
+![drop](https://user-images.githubusercontent.com/24767024/175818476-90fdac84-9f5b-4079-b580-199055cf1ed4.gif)
 </kbd>
 
 Running over dropped items will have the player pick them up and add them to their inventory.
