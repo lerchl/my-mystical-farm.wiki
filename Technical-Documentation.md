@@ -33,8 +33,11 @@ The inventory is handled by the Inventory Manager Script which manages all the o
 
 ## Inventory Manager Script
 The Inventory Manager Script manages the slots of the inventory panel, the items and the money. An item respectively inherits from the Item Class which contains the name, sprite and a bool which determines whether the given item is stackable. Dragging and dropping a stack, which contains an item and all its properties, is managed in the DragDrop Script by utilizing interfaces that Unity provides – IBeginDragHandler, IEndDragHandler and IDragHandler.
+
 Item Class derives from ScriptableObject and acts as a template that defines what information each object holds. Instead of making copies of an item prefab with different values each time, scriptable objects are used. An object can then be created through [CreateAssetMenu] by right clicking in the Unity project and setting its values. In order to see the UI elements of a specific item, the RefreshUI() function of the Inventory Manager Script is called and the elements get updated to display the information of the corresponding item.
+
 Via the Dropped Item Script, a game object is removed by calling Destroy(), which means it is no longer visible on the ground of the game. Additionally, the item is instantiated with the Add() function of the Inventory Manager Script making the stack appear in the inventory. The inventory canvas UI can be toggled between showing and hiding by pressing <kbd>e</kbd>.
+
 Furthermore, each item, being either a mushroom, a chili pepper or an egg, is managed by a considerably smaller script, which takes care of atomic functions. These scripts consist of:
 * Chili
 * Mushroom
